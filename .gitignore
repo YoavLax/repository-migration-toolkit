@@ -1,0 +1,35 @@
+# Logs
+*.log
+
+# Temporary files
+temp/
+tmp/
+
+# Personal access tokens
+.env
+.env.local
+.env.production
+.env.staging
+
+# PowerShell specific
+*.ps1xml
+*_profile.ps1
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Custom sensitive files
+*token*
+*secret*
+*credential*
+
+# Local configuration files that might contain sensitive data
+config.local.*
+settings.local.*
